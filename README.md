@@ -25,6 +25,17 @@ Dignify 캐릭터(두더지)와 3D 아이콘을 OpenAI 이미지 모델로 만�
 
 만들기 외의 탭(수정, 각도, 색상)과 API 키 넣는 법, 오류 해결은 3D 아이콘 스튜디오와 같습니다. `~/Documents/3d-icon-studio/실행_가이드.md` 를 보세요.
 
+**사이트: https://ziikite.github.io/dignify-icon-studio/**
+
+## 고친 뒤 사이트에 반영하기
+
+```bash
+cd ~/Documents/dignify-icon-studio
+git add -A && git commit -m "변경 내용" && git push
+```
+
+1~2분 뒤 사이트에 반영됩니다.
+
 ## 내 컴퓨터에서 열어 보기
 
 ```bash
@@ -36,5 +47,4 @@ http://localhost:4176 를 엽니다.
 
 ## 아직 안 한 것
 
-- 사이트 주소로 올리기(GitHub Pages)는 아직 하지 않았습니다.
 - 실제 OpenAI 응답으로는 시험하지 못했습니다. 프롬프트 선택·추가·저장 동작만 확인했습니다.
